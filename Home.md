@@ -37,3 +37,5 @@ we first use a `RemoveBracketedTextTransformer` to remove the often-absent basio
 ## Usage
 
 See [[Usage with OpenRefine]].
+
+See the [API Documentation](https://rbgkew.github.io/String-Transformers/apidocs/0.1.0/) for the [full list of Transformers](https://rbgkew.github.io/String-Transformers/apidocs/0.1.0/overview-tree.html).
