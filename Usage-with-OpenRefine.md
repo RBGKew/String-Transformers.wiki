@@ -23,3 +23,5 @@ return cle.transform(value)
 5. Click _OK_!
 
 [[string-transform-authors.png|align=center]]
+
+A full list of all Transformers is in the [API Documentation](https://rbgkew.github.io/String-Transformers/apidocs/0.1.0/overview-tree.html).
