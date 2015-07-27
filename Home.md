@@ -16,7 +16,13 @@ To transform
 
 so they match
 
-A `LowerCaseTransformer` followed by a `StripNonAlphanumericCharacters` would turn all three strings into “royal botanic gardens kew”.
+A `LowerCaseTransformer` followed by a `StripNonAlphanumericCharacters` would turn all three strings into “royal botanic gardens kew”:
+
+|Original                       | After LowerCaseTransformer   | After StripNonAlphanumericCharacters |
+|-------------------------------|------------------------------|--------------------------------------|
+|“Royal Botanic Gardens, Kew”   | “royal botanic gardens, kew” | “royal botanic gardens kew”          |
+|”royal botanic gardens kew”    | ”royal botanic gardens kew”  | ”royal botanic gardens kew”          |
+|“ROYAL BOTANIC GARDENS KEW”    | ”royal botanic gardens kew”  | ”royal botanic gardens kew”          |
 
 If we also want to match “R.B.G. Kew” then we could use `StripNonAlphanumericCharacters`, then `TitleCaseTransformer`, then `CapitalLettersExtractor` to end with “R B G K” in each case — although this will also match against “Rather big grey koala”, so we must be careful!
 
