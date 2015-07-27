@@ -2,7 +2,7 @@ Welcome to the String-Transformers wiki!
 
 # String Transformers
 
-String Transformers is a collection of Java classes which implement a `transform` method, taking a character string and changing it into another.  They are useful as part of a process for matching character strings against each other and deciding whether the things they represent are the same.  For example, in a messy database we probably “Royal Botanic Gardens, Kew” to match against ”royal botanic gardens kew”, “ROYAL BOTANIC GARDENS KEW” and maybe even “R.B.G. Kew”.
+String Transformers is a collection of Java classes which implement a `transform` method, taking a character string and changing it into another.  They are useful as part of a process for matching character strings against each other and deciding whether the things they represent are the same.  For example, in a messy database we probably want “Royal Botanic Gardens, Kew” to match against ”royal botanic gardens kew”, “ROYAL BOTANIC GARDENS KEW” and maybe even “R.B.G. Kew”.
 
 Some of the transformers are generic: `CapitalLettersExtractor` removes non-capital letters from a string.  Others are geared towards handling scientific names, like `StripBasionymAuthorTransformer`.
 
