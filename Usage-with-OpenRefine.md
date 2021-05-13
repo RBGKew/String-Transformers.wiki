@@ -3,7 +3,7 @@
 ## Installation
 
 1. Download and install [OpenRefine](http://www.openrefine.org/).
-2. [Download the String Transformers JAR](https://repo1.maven.org/maven2/org/kew/rmf/string-transformers/0.2.0/string-transformers-0.2.0.jar)
+2. [Download the String Transformers JAR](https://repo1.maven.org/maven2/org/kew/rmf/string-transformers/0.2.1/string-transformers-0.2.1.jar)
 and [Apache Commons-Lang3 JAR](https://repo1.maven.org/maven2/org/apache/commons/commons-lang3/3.3.2/commons-lang3-3.3.2.jar)
 3. Put both JAR files in OpenRefine's `webapp/extensions/jython/module/MOD-INF/lib` directory
 4. (Re)start OpenRefine.
